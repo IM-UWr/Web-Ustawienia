@@ -1,9 +1,28 @@
 # Pages CMS — Web-Ustawienia: Ustawienia całej strony: menu, stopka, skróty, baner, nagłówki działów, tło i sekcje, deklaracja dostępności, polityka prywatności.
 # Wygenerowane przy migracji z Avean/IM-Website-test; pola „Opublikowany” usunięte (bez wersji roboczych).
 # Zlecenie 40: opisy formularzy (tylko właściciel; gdzie widać), Facebook i YouTube w stopce, podłączone zdjęcia nagłówków działów, usunięte resztki starego banera i przyciski okładki, ukryte hasła bez liczb; deklaracja, prywatność i „O stronie” w jawnym Markdownie.
+# Media (22.11.2026): tylko własne foldery repozytorium. Na stronie pliki ze wszystkich repozytoriów są we wspólnym /pliki,
+# a ten sam plik w dwóch repozytoriach zatrzymuje budowę; osobne foldery to wykluczają. Pilnuje skrypty/sprawdz_pola_cms.py (Web-Core).
 media:
-  input: public/pliki
-  output: /pliki
+- name: baner
+  label: 'Media: baner'
+  input: public/pliki/baner
+  output: /pliki/baner
+  rename: safe
+- name: naglowki
+  label: 'Media: nagłówki działów'
+  input: public/pliki/naglowki
+  output: /pliki/naglowki
+  rename: safe
+- name: partnerzy
+  label: 'Media: partnerzy'
+  input: public/pliki/partnerzy
+  output: /pliki/partnerzy
+  rename: safe
+- name: ustawienia
+  label: 'Media: logo i inne'
+  input: public/pliki/ustawienia
+  output: /pliki/ustawienia
   rename: safe
 settings:
   commit:
@@ -29,6 +48,7 @@ content:
         label: Zdjęcie (poziome, ok. 2400 px szerokości)
         type: image
         options:
+          media: baner
           path: public/pliki/baner
       - name: opis
         label: Opis zdjęcia (dla niewidomych)
@@ -49,7 +69,8 @@ content:
       label: Logo w nagłówku (opcjonalnie)
       type: image
       options:
-        path: public/pliki
+        media: ustawienia
+        path: public/pliki/ustawienia
     - name: tlo_strony
       label: Tło strony
       hidden: true
@@ -118,6 +139,7 @@ content:
             description: Zdjęcie poziome, co najmniej ok. 1200 px szerokości. Puste = zdjęcie domyślne działu.
             type: image
             options:
+              media: naglowki
               path: public/pliki/naglowki
           - name: kadr
             label: Kadr
@@ -132,6 +154,7 @@ content:
             description: Zdjęcie poziome, co najmniej ok. 1200 px szerokości. Puste = zdjęcie domyślne działu.
             type: image
             options:
+              media: naglowki
               path: public/pliki/naglowki
           - name: kadr
             label: Kadr
@@ -146,6 +169,7 @@ content:
             description: Zdjęcie poziome, co najmniej ok. 1200 px szerokości. Puste = zdjęcie domyślne działu.
             type: image
             options:
+              media: naglowki
               path: public/pliki/naglowki
           - name: kadr
             label: Kadr
@@ -161,6 +185,7 @@ content:
             description: Zdjęcie poziome, co najmniej ok. 1200 px szerokości. Puste = zdjęcie domyślne działu.
             type: image
             options:
+              media: naglowki
               path: public/pliki/naglowki
           - name: kadr
             label: Kadr
@@ -175,6 +200,7 @@ content:
             description: Zdjęcie poziome, co najmniej ok. 1200 px szerokości. Puste = zdjęcie domyślne działu.
             type: image
             options:
+              media: naglowki
               path: public/pliki/naglowki
           - name: kadr
             label: Kadr
@@ -339,6 +365,7 @@ content:
         label: Logo
         type: image
         options:
+          media: partnerzy
           path: public/pliki/partnerzy
       - name: adres
         label: Strona partnera
@@ -493,10 +520,10 @@ content:
     options:
       format: markdown
     description: |-
-      Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w „Media” i wklej link. Wygląd sprawdzaj po przebudowaniu strony (Podgląd).
+      Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w jeden z folderów „Media: …” i wklej link w postaci /pliki/baner/nazwa-pliku.pdf. Po wgraniu sprawdź nazwę w Media: gdy plik o tej nazwie już jest, CMS dopisze -1. Wygląd sprawdzaj po przebudowaniu strony (Podgląd).
   - name: tresc_en
     label: Treść EN
-    description: "Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w „Media” i wklej link. Wygląd sprawdzaj po przebudowaniu strony (Podgląd). Puste = strona angielska pokaże treść polską."
+    description: "Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w jeden z folderów „Media: …” i wklej link w postaci /pliki/baner/nazwa-pliku.pdf. Po wgraniu sprawdź nazwę w Media: gdy plik o tej nazwie już jest, CMS dopisze -1. Wygląd sprawdzaj po przebudowaniu strony (Podgląd). Puste = strona angielska pokaże treść polską."
     type: code
     options:
       format: markdown
@@ -559,10 +586,10 @@ content:
     options:
       format: markdown
     description: |-
-      Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w „Media” i wklej link. Wygląd sprawdzaj po przebudowaniu strony (Podgląd).
+      Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w jeden z folderów „Media: …” i wklej link w postaci /pliki/baner/nazwa-pliku.pdf. Po wgraniu sprawdź nazwę w Media: gdy plik o tej nazwie już jest, CMS dopisze -1. Wygląd sprawdzaj po przebudowaniu strony (Podgląd).
   - name: tresc_en
     label: Treść EN
-    description: "Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w „Media” i wklej link. Wygląd sprawdzaj po przebudowaniu strony (Podgląd). Puste = strona angielska pokaże treść polską."
+    description: "Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w jeden z folderów „Media: …” i wklej link w postaci /pliki/baner/nazwa-pliku.pdf. Po wgraniu sprawdź nazwę w Media: gdy plik o tej nazwie już jest, CMS dopisze -1. Wygląd sprawdzaj po przebudowaniu strony (Podgląd). Puste = strona angielska pokaże treść polską."
     type: code
     options:
       format: markdown
@@ -625,10 +652,10 @@ content:
     options:
       format: markdown
     description: |-
-      Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w „Media” i wklej link. Wygląd sprawdzaj po przebudowaniu strony (Podgląd).
+      Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w jeden z folderów „Media: …” i wklej link w postaci /pliki/baner/nazwa-pliku.pdf. Po wgraniu sprawdź nazwę w Media: gdy plik o tej nazwie już jest, CMS dopisze -1. Wygląd sprawdzaj po przebudowaniu strony (Podgląd).
   - name: tresc_en
     label: Treść EN
-    description: "Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w „Media” i wklej link. Wygląd sprawdzaj po przebudowaniu strony (Podgląd). Puste = strona angielska pokaże treść polską."
+    description: "Jawny Markdown: ## rozpoczyna sekcję i pozycję spisu; {#id} zachowuje adres sekcji. Zwykły tekst jest prozą domyślnie; nie wymaga otaczających znaczników. Specjalne układy wymagają znaczników, np. :::kafelki, :::etapy, :::zakladki. Komentarze <!-- … --> objaśniają bloki; na stronie ich nie widać. Zachowaj pasujące końcowe dwukropki. Plik PDF: wgraj w jeden z folderów „Media: …” i wklej link w postaci /pliki/baner/nazwa-pliku.pdf. Po wgraniu sprawdź nazwę w Media: gdy plik o tej nazwie już jest, CMS dopisze -1. Wygląd sprawdzaj po przebudowaniu strony (Podgląd). Puste = strona angielska pokaże treść polską."
     type: code
     options:
       format: markdown
