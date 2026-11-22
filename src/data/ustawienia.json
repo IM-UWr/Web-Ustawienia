@@ -1,6 +1,6 @@
 {
   "baner": {
-    "zdjecie": "/pliki/baner/kampus-zmierzch.jpg",
+    "zdjecie": "/pliki/ustawienia/baner/kampus-zmierzch.jpg",
     "opis": "Kampus przy placu Grunwaldzkim o zmierzchu: budynek Instytutu Matematycznego wśród drzew, nad Odrą",
     "opis_en": "The campus at plac Grunwaldzki at dusk: the Mathematical Institute building among trees, by the Oder",
     "podpis_telefon": "",
@@ -117,23 +117,23 @@
     "wariant": "granat",
     "zdjecia": {
       "instytut": {
-        "zdjecie": "/pliki/naglowki/instytut.jpg",
+        "zdjecie": "/pliki/ustawienia/naglowki/instytut.jpg",
         "kadr": "50% 42%"
       },
       "nauka": {
-        "zdjecie": "/pliki/naglowki/nauka.jpg",
+        "zdjecie": "/pliki/ustawienia/naglowki/nauka.jpg",
         "kadr": "50% 30%"
       },
       "studia": {
-        "zdjecie": "/pliki/naglowki/studia.jpg",
+        "zdjecie": "/pliki/ustawienia/naglowki/studia.jpg",
         "kadr": "50% 40%"
       },
       "aktualnosci": {
-        "zdjecie": "/pliki/naglowki/aktualnosci-skok.jpg",
+        "zdjecie": "/pliki/ustawienia/naglowki/aktualnosci-skok.jpg",
         "kadr": "48% 52%"
       },
       "popularyzacja": {
-        "zdjecie": "/pliki/naglowki/popularyzacja.jpg",
+        "zdjecie": "/pliki/ustawienia/naglowki/popularyzacja.jpg",
         "kadr": "50% 40%"
       }
     }
