@@ -12,18 +12,18 @@ tresc_en: |
 
   The Mathematical Institute of the University of Wrocław is committed to making its website accessible in accordance with the Polish Act of 4 April 2019 on the digital accessibility of websites and mobile applications of public bodies.
 
-  ## How the site was built {#how-the-site-was-built}
+  ## How the site was built {#jak-zbudowano-stronę}
 
   - the layout works on phones and with screen magnification,
   - the site can be used with the keyboard alone; there is a "skip to content" link,
   - colours meet the WCAG 2.1 AA contrast requirements in light and dark mode,
   - photos have text descriptions, and mathematical formulas are rendered as text (KaTeX).
 
-  ## Known limitations {#known-limitations}
+  ## Known limitations {#znane-ograniczenia}
 
   Some attachments (PDF files) published earlier on the old website may not be fully accessible.
 
-  ## Feedback {#feedback}
+  ## Feedback {#zgłoszenia}
 
   If something on the site is not accessible to you, please write to [dyrekcja@math.uni.wroc.pl](mailto:dyrekcja@math.uni.wroc.pl).
 opublikowany: true

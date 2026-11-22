@@ -18,7 +18,7 @@ tresc_en: |
   - The theme choice (light or dark) is stored only in your browser (localStorage) and is never sent anywhere.
   - The Google map on the Institute page (Contact and getting here) loads only after you click „Show Google map”; from then on Google (Google Maps) may set its own cookies. The choice is remembered in your browser (localStorage).
 
-  ## Seminar email notifications {#seminar-email-notifications}
+  ## Seminar email notifications {#powiadomienia-e-mail-o-seminariach}
 
   - If you sign up on a seminar page, we store your email address, the seminar you chose and the dates of signing up, confirming and unsubscribing.
   - The address is used **only** to send emails about new talks in that seminar. It is not shared with anyone and is not used for any other purpose.

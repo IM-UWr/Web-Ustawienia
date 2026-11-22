@@ -188,7 +188,7 @@
         },
         {
           "nazwa": "Na co dzień",
-          "nazwa_en": "Everyday",
+          "nazwa_en": "Day to day",
           "opis": "zajęcia, kalendarz, pierwszy rok, tutornia",
           "opis_en": "classes, calendar, first year, tutoring",
           "kierunki": false,
@@ -297,7 +297,7 @@
               "etykieta": "Dla uczniów",
               "etykieta_en": "For pupils",
               "opis": "kółka, obozy i konkursy",
-              "opis_en": "clubs, camps and competitions",
+              "opis_en": "maths circles, camps and competitions",
               "adres": "/popularyzacja/uczniowie"
             },
             {
