@@ -343,7 +343,7 @@ content:
         type: string
       - name: opis
         label: Opis
-        description: Mała linia pod nazwą w menu i podpowiedź po najechaniu na link w stopce, np. Portal usług Instytutu.
+        description: Podpowiedź po najechaniu na IM Home w menu i w stopce (pod nazwą nic się nie pokazuje), np. Portal usług Instytutu.
         type: string
       - name: opis_en
         label: Opis EN
