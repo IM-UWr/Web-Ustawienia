@@ -1,6 +1,7 @@
 # Pages CMS — Web-Ustawienia: Ustawienia całej strony: menu, stopka, skróty, baner, nagłówki działów, tło i sekcje, deklaracja dostępności, polityka prywatności.
 # Wygenerowane przy migracji z Avean/IM-Website-test; pola „Opublikowany” usunięte (bez wersji roboczych).
 # Zlecenie 40: opisy formularzy (tylko właściciel; gdzie widać), Facebook i YouTube w stopce, podłączone zdjęcia nagłówków działów, usunięte resztki starego banera i przyciski okładki, ukryte hasła bez liczb; deklaracja, prywatność i „O stronie” w jawnym Markdownie.
+# Zlecenie 82: Dane kontaktowe — opcjonalne pole „Drugi telefon” (telefon_2): drugi numer Instytutu w bloku „Kontakt i dojazd” (strona działu Instytut i strona /instytut/kontakt).
 # Media (22.11.2026): jedno, we własnym folderze repozytorium (podfoldery zakłada redaktor). Na stronie pliki ze wszystkich repozytoriów są we wspólnym /pliki,
 # a ten sam plik w dwóch repozytoriach zatrzymuje budowę; własny folder repozytorium to wyklucza. Pilnuje skrypty/sprawdz_pola_cms.py (Web-Core).
 media:
@@ -306,6 +307,7 @@ content:
           hidden: true
     - name: kontakt
       label: Dane kontaktowe (stopka)
+      description: Stopka każdej strony oraz blok „Kontakt i dojazd” na stronie działu Instytut i na stronie „Kontakt i dojazd”.
       type: object
       fields:
       - name: adres
@@ -313,6 +315,10 @@ content:
         type: string
       - name: telefon
         label: Telefon
+        type: string
+      - name: telefon_2
+        label: Drugi telefon (opcjonalnie)
+        description: Pod pierwszym numerem w wierszu „Telefon” bloku „Kontakt i dojazd” (strona działu Instytut i strona „Kontakt i dojazd”). Stopka pokazuje tylko pierwszy numer. Puste = bez drugiego numeru.
         type: string
       - name: email
         label: E-mail
