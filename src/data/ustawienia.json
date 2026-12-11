@@ -104,6 +104,13 @@
   },
   "facebook": "https://www.facebook.com/IMUWr",
   "youtube": "https://www.youtube.com/channel/UCO0NMxdgMe2ZISJAbEcKH4w",
+  "portal": {
+    "etykieta": "IM Home",
+    "etykieta_en": "IM Home",
+    "adres": "https://im-math.pl",
+    "opis": "Portal usług Instytutu",
+    "opis_en": "Institute services portal"
+  },
   "archiwum": "https://www.math.uni.wroc.pl/",
   "partnerzy": [],
   "powiadomienia": {

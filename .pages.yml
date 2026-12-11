@@ -21,7 +21,7 @@ content:
   items:
   - name: ustawienia
     label: Strona główna i kontakt
-    description: Tylko właściciel. Okładka strony głównej (zdjęcie, tekst pod nazwą Instytutu, wydarzenia), sekcja „Studiuj matematykę” i menu „Studia”, zdjęcia w nagłówkach działów, kontakt i profile w stopce.
+    description: Tylko właściciel. Okładka strony głównej (zdjęcie, tekst pod nazwą Instytutu, wydarzenia), sekcja „Studiuj matematykę” i menu „Studia”, zdjęcia w nagłówkach działów, kontakt i profile w stopce, portal usług (IM Home) w menu i w stopce.
     type: file
     path: src/data/ustawienia.json
     format: json
@@ -325,6 +325,29 @@ content:
       label: YouTube (adres kanału)
       description: Ikona z linkiem w stopce każdej strony, polskiej i angielskiej. Np. https://www.youtube.com/channel/…. Puste = bez ikony.
       type: string
+    - name: portal
+      label: Portal usług (IM Home)
+      description: "Portal usług Instytutu: duża pozycja w menu z hamburgera (pod Aktualnościami) i link w stopce. Puste »Adres« = nie pokazuj."
+      type: object
+      fields:
+      - name: etykieta
+        label: Nazwa
+        description: Np. IM Home.
+        type: string
+      - name: etykieta_en
+        label: Nazwa EN
+        type: string
+      - name: adres
+        label: Adres
+        description: Np. https://im-math.pl. Puste = bez pozycji w menu i w stopce.
+        type: string
+      - name: opis
+        label: Opis
+        description: Mała linia pod nazwą w menu i podpowiedź po najechaniu na link w stopce, np. Portal usług Instytutu.
+        type: string
+      - name: opis_en
+        label: Opis EN
+        type: string
     - name: archiwum
       label: Adres archiwum starej strony
       type: string
