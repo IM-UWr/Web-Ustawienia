@@ -17,21 +17,24 @@
               "etykieta_en": "Management",
               "opis": "dyrekcja i Rada Instytutu",
               "opis_en": "directors and Institute Council",
-              "adres": "/instytut/wladze"
+              "adres": "/instytut/wladze",
+              "pozycja": false
             },
             {
               "etykieta": "Pracownicy",
               "etykieta_en": "Staff",
               "opis": "spis osób, pokoje, kontakt",
               "opis_en": "people, rooms, contact",
-              "adres": "/pracownicy"
+              "adres": "/pracownicy",
+              "pozycja": false
             },
             {
               "etykieta": "Warto wiedzieć",
               "etykieta_en": "Highlights",
               "opis": "profesorowie, odkrycia, nagrody",
               "opis_en": "professors, discoveries, awards",
-              "adres": "/instytut/warto-wiedziec"
+              "adres": "/instytut/warto-wiedziec",
+              "pozycja": false
             }
           ]
         },
@@ -47,14 +50,16 @@
               "etykieta_en": "Structure and departments",
               "opis": "osiem zakładów i pracownia",
               "opis_en": "eight departments and a unit",
-              "adres": "/instytut/struktura"
+              "adres": "/instytut/struktura",
+              "pozycja": false
             },
             {
               "etykieta": "Kontakt",
               "etykieta_en": "Contact",
               "opis": "adres, sekretariat, dojazd",
               "opis_en": "address, office, directions",
-              "adres": "/instytut/kontakt"
+              "adres": "/instytut/kontakt",
+              "pozycja": false
             }
           ]
         },
@@ -70,14 +75,16 @@
               "etykieta_en": "IT infrastructure",
               "opis": "konta, sieć, drukarki",
               "opis_en": "accounts, network, printers",
-              "adres": "/instytut/infrastruktura-informatyczna"
+              "adres": "/instytut/infrastruktura-informatyczna",
+              "pozycja": false
             },
             {
               "etykieta": "Biblioteka",
               "etykieta_en": "Library (in Polish)",
               "opis": "Biblioteka Wydziałowa im. Kazimierza Urbanika",
               "opis_en": "Faculty Library",
-              "adres": "https://wmi.uwr.edu.pl/biblioteka-wydzialowa/"
+              "adres": "https://wmi.uwr.edu.pl/biblioteka-wydzialowa/",
+              "pozycja": false
             }
           ]
         }
@@ -100,21 +107,24 @@
               "etykieta_en": "Seminars",
               "opis": "cotygodniowe seminaria zakładów",
               "opis_en": "weekly department seminars",
-              "adres": "/seminaria"
+              "adres": "/seminaria",
+              "pozycja": false
             },
             {
               "etykieta": "Konferencje",
               "etykieta_en": "Conferences",
               "opis": "organizowane przez Instytut",
               "opis_en": "organised by the Institute",
-              "adres": "/nauka/konferencje"
+              "adres": "/nauka/konferencje",
+              "pozycja": false
             },
             {
               "etykieta": "Obrony doktorskie",
               "etykieta_en": "PhD defences",
               "opis": "rozprawy i terminy obron",
               "opis_en": "theses and defence dates",
-              "adres": "/obrony-doktorskie"
+              "adres": "/obrony-doktorskie",
+              "pozycja": false
             }
           ]
         },
@@ -130,21 +140,24 @@
               "etykieta_en": "Grants",
               "opis": "realizowane i zakończone",
               "opis_en": "ongoing and completed",
-              "adres": "/nauka/granty"
+              "adres": "/nauka/granty",
+              "pozycja": false
             },
             {
               "etykieta": "Publikacje",
               "etykieta_en": "Publications",
               "opis": "wykazy roczne",
               "opis_en": "annual lists",
-              "adres": "/nauka/publikacje"
+              "adres": "/nauka/publikacje",
+              "pozycja": false
             },
             {
               "etykieta": "Sukcesy",
               "etykieta_en": "Achievements",
               "opis": "nagrody i wyróżnienia",
               "opis_en": "awards and distinctions",
-              "adres": "/nauka/sukcesy"
+              "adres": "/nauka/sukcesy",
+              "pozycja": false
             }
           ]
         },
@@ -160,14 +173,16 @@
               "etykieta_en": "Doctoral school",
               "opis": "Kolegium Doktorskie Matematyki",
               "opis_en": "Doctoral College of Mathematics",
-              "adres": "/studia/szkola-doktorska"
+              "adres": "/studia/szkola-doktorska",
+              "pozycja": false
             },
             {
               "etykieta": "Rada Dyscypliny Matematyka",
               "etykieta_en": "Mathematics Discipline Council (in Polish)",
               "opis": "doktoraty i habilitacje",
               "opis_en": "PhDs and habilitations",
-              "adres": "https://bip.uni.wroc.pl/1436/237/sklad-rady-dyscypliny-naukowej-matematyka.html"
+              "adres": "https://bip.uni.wroc.pl/1436/237/sklad-rady-dyscypliny-naukowej-matematyka.html",
+              "pozycja": false
             }
           ]
         }
@@ -183,12 +198,11 @@
           "nazwa_en": "Programmes",
           "opis": "matematyka, SIAD, ISIM, doktorat",
           "opis_en": "mathematics, SIAD, ISIM, PhD",
-          "kierunki": true,
-          "linki": []
+          "kierunki": true
         },
         {
-          "nazwa": "Na co dzień",
-          "nazwa_en": "Day to day",
+          "nazwa": "Zajęcia",
+          "nazwa_en": "Classes",
           "opis": "zajęcia, kalendarz, pierwszy rok, tutornia",
           "opis_en": "classes, calendar, first year, tutoring",
           "kierunki": false,
@@ -198,35 +212,40 @@
               "etykieta_en": "Timetable",
               "opis": "przedmioty, terminy, sale",
               "opis_en": "courses, times, rooms",
-              "adres": "/studia/plan-zajec"
+              "adres": "/studia/plan-zajec",
+              "pozycja": false
             },
             {
               "etykieta": "Rok akademicki",
               "etykieta_en": "Academic year",
               "opis": "semestry, sesje, przerwy",
               "opis_en": "semesters, exam sessions, breaks",
-              "adres": "/studia/rok-akademicki"
+              "adres": "/studia/rok-akademicki",
+              "pozycja": false
             },
             {
               "etykieta": "Zajęcia i konsultacje",
               "etykieta_en": "Classes and office hours",
               "opis": "zapisy i dyżury",
               "opis_en": "enrolment and office hours",
-              "adres": "/studia/zajecia"
+              "adres": "/studia/zajecia",
+              "pozycja": false
             },
             {
               "etykieta": "Pierwszy rok",
               "etykieta_en": "First year",
               "opis": "pierwsze kroki na studiach",
               "opis_en": "first steps at university",
-              "adres": "/studia/pierwszy-rok"
+              "adres": "/studia/pierwszy-rok",
+              "pozycja": false
             },
             {
               "etykieta": "Tutornia",
               "etykieta_en": "Tutoring room",
               "opis": "dyżury starszych studentów",
               "opis_en": "help from senior students",
-              "adres": "/studia/tutornia"
+              "adres": "/studia/tutornia",
+              "pozycja": false
             }
           ]
         },
@@ -242,35 +261,40 @@
               "etykieta_en": "Exams and diploma",
               "opis": "sesja i egzamin dyplomowy",
               "opis_en": "exam session and final exam",
-              "adres": "/studia/egzaminy-i-dyplom"
+              "adres": "/studia/egzaminy-i-dyplom",
+              "pozycja": false
             },
             {
               "etykieta": "Procedura dyplomowania",
               "etykieta_en": "Diploma procedure",
               "opis": "praca, recenzje, obrona",
               "opis_en": "thesis, reviews, defence",
-              "adres": "/studia/procedura-dyplomowania"
+              "adres": "/studia/procedura-dyplomowania",
+              "pozycja": false
             },
             {
               "etykieta": "Sprawy studenckie",
               "etykieta_en": "Student affairs",
               "opis": "wnioski, stypendia, dziekanat",
               "opis_en": "requests, scholarships, dean’s office",
-              "adres": "/studia/sprawy-studenckie"
+              "adres": "/studia/sprawy-studenckie",
+              "pozycja": false
             },
             {
               "etykieta": "Program MOST",
               "etykieta_en": "MOST programme",
               "opis": "semestr na innej polskiej uczelni",
               "opis_en": "a semester at another Polish university",
-              "adres": "/studia/program-most"
+              "adres": "/studia/program-most",
+              "pozycja": false
             },
             {
               "etykieta": "Skrypty i materiały",
               "etykieta_en": "Lecture notes and materials",
               "opis": "materiały do przedmiotów",
               "opis_en": "course materials",
-              "adres": "/studia/skrypty"
+              "adres": "/studia/skrypty",
+              "pozycja": false
             }
           ]
         }
@@ -298,21 +322,24 @@
               "etykieta_en": "For pupils",
               "opis": "kółka, obozy i konkursy",
               "opis_en": "maths circles, camps and competitions",
-              "adres": "/popularyzacja/uczniowie"
+              "adres": "/popularyzacja/uczniowie",
+              "pozycja": false
             },
             {
               "etykieta": "Dla nauczycieli",
               "etykieta_en": "For teachers",
               "opis": "szkolenia",
               "opis_en": "training",
-              "adres": "/popularyzacja/nauczyciele"
+              "adres": "/popularyzacja/nauczyciele",
+              "pozycja": false
             },
             {
               "etykieta": "Dla wszystkich",
               "etykieta_en": "For everyone",
               "opis": "wykłady popularnonaukowe",
               "opis_en": "popular science lectures",
-              "adres": "/popularyzacja/wszyscy"
+              "adres": "/popularyzacja/wszyscy",
+              "pozycja": false
             }
           ]
         },
@@ -328,21 +355,24 @@
               "etykieta_en": "Wrocław Mathematicians Foundation (in Polish)",
               "opis": "fmw.math.uni.wroc.pl",
               "opis_en": "fmw.math.uni.wroc.pl",
-              "adres": "https://fmw.math.uni.wroc.pl/"
+              "adres": "https://fmw.math.uni.wroc.pl/",
+              "pozycja": false
             },
             {
               "etykieta": "Wrocławski Portal Matematyczny",
               "etykieta_en": "Wrocław Mathematical Portal (in Polish)",
               "opis": "matematyka.wroc.pl",
               "opis_en": "matematyka.wroc.pl",
-              "adres": "https://www.matematyka.wroc.pl/"
+              "adres": "https://www.matematyka.wroc.pl/",
+              "pozycja": false
             },
             {
               "etykieta": "Wrocławski Oddział PTM",
               "etykieta_en": "Polish Mathematical Society, Wrocław Branch (in Polish)",
               "opis": "ptm.math.uni.wroc.pl",
               "opis_en": "ptm.math.uni.wroc.pl",
-              "adres": "https://ptm.math.uni.wroc.pl/"
+              "adres": "https://ptm.math.uni.wroc.pl/",
+              "pozycja": false
             }
           ]
         }
