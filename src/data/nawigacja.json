@@ -250,8 +250,8 @@
           ]
         },
         {
-          "nazwa": "Dyplom i sprawy",
-          "nazwa_en": "Diploma and student affairs",
+          "nazwa": "Zasady studiowania",
+          "nazwa_en": "Study rules",
           "opis": "egzaminy, dyplom, wnioski, wyjazdy",
           "opis_en": "exams, diploma, requests, exchanges",
           "kierunki": false,
