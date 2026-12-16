@@ -224,9 +224,9 @@
               "pozycja": false
             },
             {
-              "etykieta": "Zajęcia i konsultacje",
-              "etykieta_en": "Classes and office hours",
-              "opis": "zapisy i dyżury",
+              "etykieta": "Zajęcia i egzaminy",
+              "etykieta_en": "Classes and exams",
+              "opis": "zapisy i harmonogram sesji",
               "opis_en": "enrolment and office hours",
               "adres": "/studia/zajecia",
               "pozycja": false
