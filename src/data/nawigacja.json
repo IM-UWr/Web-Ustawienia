@@ -257,6 +257,22 @@
           "kierunki": false,
           "linki": [
             {
+              "etykieta": "Pierwszy rok",
+              "etykieta_en": "First Year",
+              "opis": "pierwsze kroki na studiach",
+              "opis_en": "first steps at university",
+              "adres": "/studia/pierwszy-rok",
+              "pozycja": false
+            },
+            {
+              "etykieta": "Sprawy studenckie",
+              "etykieta_en": "Student affairs",
+              "opis": "wnioski, stypendia, dziekanat",
+              "opis_en": "requests, scholarships, dean’s office",
+              "adres": "/studia/sprawy-studenckie",
+              "pozycja": false
+            },
+            {
               "etykieta": "Egzaminy i dyplom",
               "etykieta_en": "Exams and diploma",
               "opis": "sesja i egzamin dyplomowy",
@@ -270,22 +286,6 @@
               "opis": "praca, recenzje, obrona",
               "opis_en": "thesis, reviews, defence",
               "adres": "/studia/procedura-dyplomowania",
-              "pozycja": false
-            },
-            {
-              "etykieta": "Sprawy studenckie",
-              "etykieta_en": "Student affairs",
-              "opis": "wnioski, stypendia, dziekanat",
-              "opis_en": "requests, scholarships, dean’s office",
-              "adres": "/studia/sprawy-studenckie",
-              "pozycja": false
-            },
-            {
-              "etykieta": "Pierwszy rok",
-              "etykieta_en": "First Year",
-              "opis": "pierwsze kroki na studiach",
-              "opis_en": "first steps at university",
-              "adres": "/studia/pierwszy-rok",
               "pozycja": false
             },
             {
