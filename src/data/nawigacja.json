@@ -232,11 +232,11 @@
               "pozycja": false
             },
             {
-              "etykieta": "Pierwszy rok",
-              "etykieta_en": "First year",
+              "etykieta": "Konsultacje",
+              "etykieta_en": "Office hours",
               "opis": "pierwsze kroki na studiach",
               "opis_en": "first steps at university",
-              "adres": "/studia/pierwszy-rok",
+              "adres": "/studia/konsultacje",
               "pozycja": false
             },
             {
