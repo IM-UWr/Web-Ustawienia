@@ -246,6 +246,12 @@
               "opis_en": "help from senior students",
               "adres": "/studia/tutornia",
               "pozycja": false
+            },
+            {
+              "etykieta": "Egzaminy",
+              "etykieta_en": "Exams",
+              "adres": "studia/egzaminy",
+              "pozycja": false
             }
           ]
         },
