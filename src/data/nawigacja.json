@@ -287,14 +287,6 @@
               "opis_en": "exam session and final exam",
               "adres": "/studia/egzaminy-i-dyplom",
               "pozycja": false
-            },
-            {
-              "etykieta": "Skrypty i materiały",
-              "etykieta_en": "Lecture notes and materials",
-              "opis": "materiały do przedmiotów",
-              "opis_en": "course materials",
-              "adres": "/studia/skrypty",
-              "pozycja": false
             }
           ]
         }
