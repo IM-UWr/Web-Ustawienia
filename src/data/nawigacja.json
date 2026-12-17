@@ -287,6 +287,12 @@
               "opis_en": "exam session and final exam",
               "adres": "/studia/egzaminy-i-dyplom",
               "pozycja": false
+            },
+            {
+              "etykieta": "Kontakt",
+              "etykieta_en": "Contact",
+              "adres": "/studia/kontakt",
+              "pozycja": false
             }
           ]
         }
