@@ -203,7 +203,7 @@
         {
           "nazwa": "Zajęcia",
           "nazwa_en": "Classes",
-          "opis": "zajęcia, kalendarz, pierwszy rok, tutornia",
+          "opis": "zajęcia, zapisy, plan, tutornia",
           "opis_en": "classes, calendar, first year, tutoring",
           "kierunki": false,
           "linki": [
