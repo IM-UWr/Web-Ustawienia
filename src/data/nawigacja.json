@@ -291,6 +291,7 @@
             {
               "etykieta": "Kontakt",
               "etykieta_en": "Contact",
+              "opis": "gdzie załatwić sprawę",
               "adres": "/studia/kontakt",
               "pozycja": false
             }
