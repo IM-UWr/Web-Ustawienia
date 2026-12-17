@@ -281,9 +281,9 @@
               "pozycja": false
             },
             {
-              "etykieta": "Procedura dyplomowania",
-              "etykieta_en": "Diploma procedure",
-              "opis": "praca, recenzje, obrona",
+              "etykieta": "Dyplomowanie",
+              "etykieta_en": "Graduation",
+              "opis": "egzamin dyplomowy i praca dyplomowa",
               "opis_en": "thesis, reviews, defence",
               "adres": "/studia/procedura-dyplomowania",
               "pozycja": false
