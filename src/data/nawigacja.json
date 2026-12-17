@@ -273,19 +273,19 @@
               "pozycja": false
             },
             {
-              "etykieta": "Egzaminy i dyplom",
-              "etykieta_en": "Exams and diploma",
-              "opis": "sesja i egzamin dyplomowy",
-              "opis_en": "exam session and final exam",
-              "adres": "/studia/egzaminy-i-dyplom",
-              "pozycja": false
-            },
-            {
               "etykieta": "Dyplomowanie",
               "etykieta_en": "Graduation",
               "opis": "egzamin dyplomowy i praca dyplomowa",
               "opis_en": "thesis, reviews, defence",
               "adres": "/studia/procedura-dyplomowania",
+              "pozycja": false
+            },
+            {
+              "etykieta": "Stypendia i wyjazdy",
+              "etykieta_en": "Scholarships and mobility",
+              "opis": "sesja i egzamin dyplomowy",
+              "opis_en": "exam session and final exam",
+              "adres": "/studia/egzaminy-i-dyplom",
               "pozycja": false
             },
             {
