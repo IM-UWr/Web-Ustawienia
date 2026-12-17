@@ -265,10 +265,10 @@
               "pozycja": false
             },
             {
-              "etykieta": "Sprawy studenckie",
-              "etykieta_en": "Student affairs",
-              "opis": "wnioski, stypendia, dziekanat",
-              "opis_en": "requests, scholarships, dean’s office",
+              "etykieta": "Przebieg studiów",
+              "etykieta_en": "Course progression",
+              "opis": "zaliczenia i egzaminy",
+              "opis_en": "exams and assessment",
               "adres": "/studia/sprawy-studenckie",
               "pozycja": false
             },
