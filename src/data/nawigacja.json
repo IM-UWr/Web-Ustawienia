@@ -292,6 +292,7 @@
               "etykieta": "Kontakt",
               "etykieta_en": "Contact",
               "opis": "gdzie załatwić sprawę",
+              "opis_en": "where to go",
               "adres": "/studia/kontakt",
               "pozycja": false
             }
